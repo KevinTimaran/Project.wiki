@@ -61,7 +61,7 @@ En resumen, el sistema busca automatizar y optimizar las tareas administrativas 
 
 ---
 
-# 1.5 Referencias 
+## 1.5 Referencias 
 En el desarrollo de este documento no se utilizaron referencias externas. Toda la información y especificaciones fueron elaboradas a partir de los requerimientos proporcionados para el proyecto de gestión académica. 
 
 
