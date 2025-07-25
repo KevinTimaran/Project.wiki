@@ -7,4 +7,7 @@ Este sistema está diseñado para ser utilizado exclusivamente por el **prestami
 La aplicación operará como una herramienta independiente, sin integración con otros sistemas externos en su versión inicial. Está enfocada en ofrecer una interfaz intuitiva y funciones específicas que respondan a las necesidades prácticas del prestamista en su día a día.
 
 Este producto servirá como una solución digital que reemplaza los métodos manuales o tradicionales de registro (como libretas, hojas de cálculo o aplicaciones no especializadas), optimizando el tiempo y reduciendo la posibilidad de errores humanos.
+
+## 2.2 Funcionamiento del producto
+Esta sección aun esta en desarrollo 
    
