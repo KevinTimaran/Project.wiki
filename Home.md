@@ -38,6 +38,30 @@ Se recomienda que cada grupo enfoque su lectura en las secciones que le correspo
 
 ---
 
+## 1.4 Alcance del producto
 
+El sistema de gestión de préstamos y cobros tiene como propósito facilitar al prestamista el control eficiente de sus operaciones, centralizando la información de sus clientes, préstamos, pagos y cobros.
+
+Entre sus principales funcionalidades se incluyen:
+
+- Registro y administración de clientes.
+- Creación y seguimiento de préstamos con cálculo automático de cuotas e intereses.
+- Registro de pagos y control de morosidad.
+- Visualización de historial de pagos y deudas pendientes.
+- Organización diaria de rutas de cobro, con filtros inteligentes.
+- Registro de gastos asociados a la actividad de cobro.
+- Protección mediante PIN de acceso para garantizar la seguridad de la información.
+
+El sistema permitirá al usuario conocer fácilmente:
+- Quiénes son sus clientes y qué préstamos tienen activos.
+- Cuánto debe pagar cada cliente según su tasa de interés.
+- Qué días deben realizarse los pagos correspondientes.
+
+En resumen, el sistema busca automatizar y optimizar las tareas administrativas del prestamista, reduciendo errores manuales y mejorando la eficiencia en la gestión diaria.
+
+---
+
+# 1.5 Referencias 
+En el desarrollo de este documento no se utilizaron referencias externas. Toda la información y especificaciones fueron elaboradas a partir de los requerimientos proporcionados para el proyecto de gestión académica. 
 
 
