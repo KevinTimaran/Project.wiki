@@ -28,5 +28,31 @@ A continuación, se detallan sus características y permisos:
 
 ---
 
+## 2.4 Entorno operativo
+
+El sistema de gestión de préstamos será implementado como una **aplicación móvil**, operando en un entorno de cliente con **base de datos local**, es decir, toda la información será almacenada directamente en el dispositivo del usuario, sin necesidad de conexión a servidores externos.
+
+Esta decisión responde a la necesidad de permitir el funcionamiento del sistema **sin conexión a internet**, asegurando su operatividad en zonas rurales o con conectividad limitada.
+
+A continuación, se detallan los requisitos técnicos mínimos recomendados para garantizar un desempeño óptimo de la aplicación:
+
+### Requisitos del lado del cliente
+
+| **Recurso**              | **Especificación mínima recomendada**                             |
+|--------------------------|---------------------------------------------------------------------|
+| **Sistema operativo**     | Android 8.0 (Oreo) o superior                                      |
+| **Memoria RAM**           | 2 GB mínimo (recomendado 3 GB o más para mejor rendimiento)        |
+| **Almacenamiento interno**| 100 MB libres como mínimo (dependerá del volumen de datos)         |
+| **Resolución de pantalla**| Mínimo 720 x 1280 (HD)                                             |
+| **Procesador**            | Quad-Core 1.4 GHz o superior                                       |
+| **Acceso a cámara**       | Opcional (para futuras funciones de captura de documentos/fotos)   |
+| **Conectividad**          | No requiere conexión constante. Se recomienda Wi-Fi o datos para copias de seguridad o actualizaciones futuras. |
+| **Compatibilidad**        | Compatible con smartphones Android. No disponible para iOS en esta versión. |
+
+>*Importante: La aplicación no requiere permisos especiales más allá del almacenamiento local y acceso a red si se activa alguna funcionalidad en línea (como copias de seguridad en la nube en futuras versiones).*
+
+
+
+
 
    
