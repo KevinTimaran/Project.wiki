@@ -19,5 +19,54 @@ El sistema usará una paleta de colores coherente, profesional y accesible, que 
 | **Mensajes de alerta**      | `#E53935` (Rojo) para errores<br>`#FB8C00` (Naranja) para advertencias<br>`#43A047` (Verde) para confirmaciones | Colores estándar para retroalimentación inmediata.                              |
 | **Íconos representativos**  | `#424242` (Gris oscuro) | Contraste suficiente sobre fondo blanco o gris claro.                           |
 | **Listados interactivos**   | Alternancia entre `#FFFFFF` y `#FAFAFA` | Mejora la separación visual entre filas de información.                         |
-| **Formulario estandarizado**| Bordes `#BDBDBD`, fondo `#FFFFFF`, texto `#212121` | Diseño limpio, con enfoque en campos activos.                                   |
+| **Formulario estandarizado**| Bordes `#BDBDBD`, fondo `#FFFFFF`, texto `#212121` | Diseño limpio, con enfoque en campos activos.|
+
+---
+
+## 3.1.2 Tipografía
+
+La aplicación utilizará una **tipografía moderna, legible y compatible con la mayoría de los dispositivos móviles Android**, garantizando accesibilidad, buena lectura y consistencia visual en todas las pantallas.
+
+### 📘 Fuentes principales
+- **Fuente utilizada**: `Roboto`  
+  Es la fuente estándar de Android, diseñada específicamente para pantallas móviles. Presenta una excelente legibilidad en distintos tamaños y resoluciones.
+- **Alternativa compatible**: `Open Sans`  
+  Se usará únicamente si se requiere una fuente secundaria para títulos o énfasis.
+
+> *Nota: No es necesario instalar fuentes externas, ya que estas fuentes están preinstaladas o disponibles por defecto en Flutter.*
+
+---
+
+### Tamaños y estilos recomendados
+
+| **Elemento**               | **Tamaño sugerido** | **Estilo**          | **Uso**                                                 |
+|----------------------------|---------------------|----------------------|----------------------------------------------------------|
+| **Texto base / cuerpo**     | 14–16 px             | Regular              | Para la mayoría del contenido, campos, descripciones.    |
+| **Títulos de sección**      | 20–24 px             | Bold / SemiBold      | Para encabezados principales en cada pantalla.           |
+| **Subtítulos / labels**     | 16–18 px             | Medium               | Para títulos de tarjetas, subtítulos y agrupaciones.     |
+| **Texto de botones (CTA)**  | 14–16 px             | Bold / Uppercase     | Para botones principales y secundarios.                  |
+| **Mensajes informativos / alertas** | 13–14 px        | Italic o Medium      | Para mostrar advertencias o confirmaciones rápidas.      |
+| **Campos de formulario**    | 14–16 px             | Regular              | Para entradas de texto del usuario.                      |
+
+---
+
+### Contraste mínimo
+
+Se seguirá la guía de accesibilidad WCAG para garantizar buena visibilidad:
+
+- **Contraste mínimo entre texto y fondo**:  
+  - **Texto normal**: Ratio mínimo **4.5:1**  
+  - **Texto grande (títulos)**: Ratio mínimo **3:1**
+
+> Los colores y tamaños han sido definidos para que la app sea accesible incluso para usuarios con baja visión o condiciones de luz adversas.
+
+---
+
+### Consideraciones adicionales
+
+- El texto nunca debe quedar truncado o cortado en pantallas pequeñas.
+- Se deben evitar textos en mayúscula prolongada (excepto botones).
+- El espaciado entre líneas debe ser suficiente para mejorar la legibilidad (recomendado: line-height 1.4x).
+
+
 
